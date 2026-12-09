@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Website architecture
+- Shared site navigation and language context wrap the root Outlet; keep every content page as a typed file route so navigation and SSR stay consistent.
+- Solution detail routes use an un-nested filename so they render independently of the solution overview.
+- Centralize translated content and CDN media pointers in browser-safe modules; never hardcode unverified company claims.
+- Contact requests are validated in a public server function and written with the server-only client; RLS exposes no visitor reads, and request keys prevent duplicate retries.
+- Hero video uses a 20-second forward/reverse loop with WebM, MP4 and a poster; mobile and reduced-motion users receive the poster.

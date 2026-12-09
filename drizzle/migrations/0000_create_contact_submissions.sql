@@ -1,0 +1,3 @@
+CREATE TABLE public.contact_submissions (id uuid PRIMARY KEY DEFAULT gen_random_uuid(), created_at timestamptz NOT NULL DEFAULT now(), name text NOT NULL, company text NOT NULL, position text NOT NULL DEFAULT '', phone text NOT NULL, email text NOT NULL, interest text NOT NULL, message text NOT NULL, request_key uuid NOT NULL UNIQUE);
+GRANT ALL ON public.contact_submissions TO service_role;
+ALTER TABLE public.contact_submissions ENABLE ROW LEVEL SECURITY;

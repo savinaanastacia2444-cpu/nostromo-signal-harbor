@@ -1,0 +1,226 @@
+export type Language = "RU" | "EN" | "UZ";
+export const text = (lang: Language, ru: string, en: string, uz: string) =>
+  lang === "RU" ? ru : lang === "EN" ? en : uz;
+export const solutions = [
+  {
+    slug: "it-infrastructure",
+    name: "IT Infrastructure",
+    title: ["IT-инфраструктура", "IT Infrastructure", "IT infratuzilma"],
+    description: [
+      "Надёжная основа для цифровых процессов вашего бизнеса.",
+      "A reliable foundation for your digital business.",
+      "Raqamli biznesingiz uchun ishonchli poydevor.",
+    ],
+    icon: "server",
+    items: [
+      "Серверное оборудование",
+      "Системы хранения данных",
+      "Виртуализация и вычислительные платформы",
+      "Модернизация корпоративной инфраструктуры",
+    ],
+  },
+  {
+    slug: "network-solutions",
+    name: "Network Solutions",
+    title: ["Сетевые решения", "Network Solutions", "Tarmoq yechimlari"],
+    description: [
+      "Связываем технологии, команды и бизнес в единую сеть.",
+      "Connecting technology, teams and business.",
+      "Texnologiya, jamoa va biznesni birlashtiramiz.",
+    ],
+    icon: "network",
+    items: [
+      "Корпоративные сети",
+      "Маршрутизация и коммутация",
+      "Беспроводные сети Wi-Fi",
+      "Сети дата-центров, мониторинг и управление",
+    ],
+  },
+  {
+    slug: "cybersecurity",
+    name: "Cybersecurity",
+    title: ["Кибербезопасность", "Cybersecurity", "Kiberxavfsizlik"],
+    description: [
+      "Комплексная защита данных и критической инфраструктуры.",
+      "Comprehensive protection for data and critical infrastructure.",
+      "Maʼlumotlar va muhim infratuzilmani kompleks himoya qilish.",
+    ],
+    icon: "shield",
+    items: [
+      "Межсетевые экраны NGFW",
+      "Защита конечных устройств",
+      "Обнаружение и предотвращение угроз",
+      "Управление доступом и идентификацией",
+      "Мониторинг и реагирование на инциденты",
+    ],
+  },
+  {
+    slug: "ai-gpu",
+    name: "AI & GPU Infrastructure",
+    title: ["AI и GPU-инфраструктура", "AI & GPU Infrastructure", "AI va GPU infratuzilma"],
+    description: [
+      "Вычислительная мощность для задач искусственного интеллекта.",
+      "Computing power for artificial intelligence.",
+      "Sunʼiy intellekt uchun hisoblash quvvati.",
+    ],
+    icon: "cpu",
+    items: [
+      "GPU-серверы и AI-платформы",
+      "Инфраструктура для обучения нейросетей",
+      "Машинное обучение",
+      "Локальные AI-модели",
+      "AI в бизнес-процессах",
+    ],
+  },
+  {
+    slug: "data-centers",
+    name: "Data Center Solutions",
+    title: ["Дата-центры", "Data Center Solutions", "Maʼlumotlar markazlari"],
+    description: [
+      "От архитектуры до готовой инфраструктуры дата-центра.",
+      "From architecture to a fully integrated data center.",
+      "Arxitekturadan tayyor infratuzilmagacha.",
+    ],
+    icon: "database",
+    items: [
+      "Проектирование и строительство ЦОД",
+      "Модернизация дата-центров",
+      "Серверное оборудование и сети",
+      "Инженерная инфраструктура",
+      "Комплексная интеграция систем",
+    ],
+  },
+  {
+    slug: "cloud-virtualization",
+    name: "Cloud & Virtualization",
+    title: ["Облака и виртуализация", "Cloud & Virtualization", "Bulut va virtualizatsiya"],
+    description: [
+      "Гибкая инфраструктура, которая растёт вместе с бизнесом.",
+      "Flexible infrastructure that grows with your business.",
+      "Biznes bilan rivojlanadigan moslashuvchan infratuzilma.",
+    ],
+    icon: "cloud",
+    items: [
+      "Частные и гибридные облака",
+      "Виртуализация серверов",
+      "Виртуализация рабочих мест",
+      "Резервное копирование",
+      "Восстановление данных",
+    ],
+  },
+  {
+    slug: "it-support",
+    name: "IT Outsourcing & Support",
+    title: [
+      "IT-аутсорсинг и поддержка",
+      "IT Outsourcing & Support",
+      "IT autsorsing va qoʻllab-quvvatlash",
+    ],
+    description: [
+      "Стабильная работа систем. Фокус на вашем бизнесе.",
+      "Stable systems. Focus on your business.",
+      "Barqaror tizimlar. Eʼtibor biznesingizga.",
+    ],
+    icon: "support",
+    items: [
+      "Техническое обслуживание оборудования",
+      "Мониторинг IT-инфраструктуры",
+      "Администрирование серверов и сетей",
+      "Поддержка пользователей",
+      "Сервисное сопровождение и консультации",
+    ],
+  },
+];
+export const industries = [
+  [
+    "Банки и финансы",
+    "Banking & Finance",
+    "Bank va moliya",
+    "Защита транзакций, отказоустойчивые системы и безопасное хранение данных.",
+    "Secure transactions, resilient systems and protected data.",
+    "Xavfsiz tranzaksiyalar, barqaror tizimlar va maʼlumotlar himoyasi.",
+  ],
+  [
+    "Государственный сектор",
+    "Government",
+    "Davlat sektori",
+    "Цифровые сервисы, защищённые сети и централизованная инфраструктура.",
+    "Digital services, secure networks and centralized infrastructure.",
+    "Raqamli xizmatlar, xavfsiz tarmoqlar va markazlashgan infratuzilma.",
+  ],
+  [
+    "Телекоммуникации",
+    "Telecommunications",
+    "Telekommunikatsiya",
+    "Масштабируемые сети, вычислительные платформы и мониторинг.",
+    "Scalable networks, computing platforms and monitoring.",
+    "Kengayadigan tarmoqlar, hisoblash platformalari va monitoring.",
+  ],
+  [
+    "Промышленность",
+    "Industry & Manufacturing",
+    "Sanoat",
+    "Интеграция производственных систем и защита промышленной инфраструктуры.",
+    "Production system integration and industrial infrastructure protection.",
+    "Ishlab chiqarish tizimlari integratsiyasi va infratuzilma himoyasi.",
+  ],
+  [
+    "Энергетика",
+    "Energy",
+    "Energetika",
+    "Непрерывность работы критических систем и контроль инфраструктуры.",
+    "Critical system continuity and infrastructure control.",
+    "Muhim tizimlar uzluksizligi va infratuzilma nazorati.",
+  ],
+  [
+    "Нефть и газ",
+    "Oil & Gas",
+    "Neft va gaz",
+    "Сети распределённых объектов и надёжная обработка данных.",
+    "Distributed site networks and reliable data processing.",
+    "Taqsimlangan obyektlar tarmogʻi va ishonchli maʼlumot qayta ishlash.",
+  ],
+  [
+    "Ритейл",
+    "Retail",
+    "Chakana savdo",
+    "Объединение торговых точек, аналитика и защита клиентских данных.",
+    "Connected stores, analytics and customer data protection.",
+    "Savdo nuqtalari integratsiyasi, tahlil va mijoz maʼlumotlari himoyasi.",
+  ],
+  [
+    "Образование и медицина",
+    "Education & Healthcare",
+    "Taʼlim va tibbiyot",
+    "Цифровая среда, безопасные данные и доступность сервисов.",
+    "Digital environments, secure data and accessible services.",
+    "Raqamli muhit, xavfsiz maʼlumotlar va xizmatlar mavjudligi.",
+  ],
+];
+export const manufacturers = [
+  "NVIDIA",
+  "HPE",
+  "Dell Technologies",
+  "Lenovo",
+  "IBM",
+  "Cisco",
+  "Huawei",
+  "Microsoft",
+  "Oracle",
+  "VMware",
+  "Fortinet",
+  "Palo Alto Networks",
+  "Check Point",
+];
+export function localized<T>(values: T[], lang: Language): T | undefined {
+  return values[lang === "RU" ? 0 : lang === "EN" ? 1 : 2];
+}
+export const nav = [
+  ["/", "Главная", "Home", "Bosh sahifa"],
+  ["/about", "О компании", "About us", "Kompaniya"],
+  ["/solutions", "Решения", "Solutions", "Yechimlar"],
+  ["/services", "Услуги", "Services", "Xizmatlar"],
+  ["/partners", "Партнёры", "Partners", "Hamkorlar"],
+  ["/projects", "Проекты", "Projects", "Loyihalar"],
+  ["/contacts", "Контакты", "Contact", "Aloqa"],
+] as const;
