@@ -59,8 +59,14 @@ export function Shell({ children }: { children: ReactNode }) {
               </select>
             </div>
             <Button asChild className="header-cta">
-              <Link to="/contacts">
-                {text(lang, "Обсудить проект", "Discuss a project", "Loyihani muhokama qilish")}
+              <Link
+                to="/contacts"
+                aria-label={text(lang, "Обсудить проект", "Discuss a project", "Loyihani muhokama qilish")}
+                title={text(lang, "Обсудить проект", "Discuss a project", "Loyihani muhokama qilish")}
+              >
+                <span className="header-cta-label">
+                  {text(lang, "Обсудить проект", "Discuss a project", "Loyihani muhokama qilish")}
+                </span>
                 <ArrowUpRight />
               </Link>
             </Button>

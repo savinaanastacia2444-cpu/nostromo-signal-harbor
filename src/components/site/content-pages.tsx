@@ -94,7 +94,7 @@ export function SolutionsPage({ services = false }: { services?: boolean }) {
             ))}
           </div>
         )}
-        <SolutionGrid />
+        <SolutionGrid services={services} />
       </div>
       <ProjectCTA />
     </>
