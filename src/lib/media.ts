@@ -1,4 +1,4 @@
-import poster from "@/assets/datacenter.jpg.asset.json";
+import poster from "@/assets/datacenter-detailed.webp.asset.json";
 import detail from "@/assets/server-detail.jpg.asset.json";
 import infrastructure from "@/assets/service-it-infrastructure.webp.asset.json";
 import network from "@/assets/service-network-solutions.webp.asset.json";
