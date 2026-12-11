@@ -35,4 +35,4 @@ use the editor.
 - Centralize translated content and CDN media pointers in browser-safe modules; never hardcode unverified company claims.
 - Keep service photographs keyed by solution slug in the shared media module and opt into them on the services page; this prevents image-order drift and leaves solution imagery unchanged.
 - Contact requests are validated in a public server function and written with the server-only client; RLS exposes no visitor reads, and request keys prevent duplicate retries.
-- Hero video uses a 20-second forward/reverse loop with WebM, MP4 and a poster; mobile and reduced-motion users receive the poster.
+- The hero uses a single static data-center photograph on every viewport; do not reintroduce background video or motion-dependent media.

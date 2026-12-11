@@ -40,18 +40,14 @@ function Index() {
   return (
     <>
       <section className="hero">
-        <video
-          className="hero-video"
-          autoPlay
-          muted
-          loop
-          playsInline
-          poster={media.poster}
+        <img
+          className="hero-media"
+          src={media.poster}
+          alt=""
           aria-hidden="true"
-        >
-          <source src={media.webm} type="video/webm" />
-          <source src={media.video} type="video/mp4" />
-        </video>
+          fetchPriority="high"
+          decoding="async"
+        />
         <div className="hero-shade" />
         <div className="hero-content container">
           <div className="hero-eyebrow">
